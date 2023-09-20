@@ -5,10 +5,8 @@ node_modules/
 dist/
 
 # Environment configuration files
-.env
 
 # Editor specific files
-.vscode/
 .idea/
 
 # Operating System specific files
@@ -18,3 +16,4 @@ Thumbs.db
 # Log files
 *.log
 package-lock.json
+config.bat
